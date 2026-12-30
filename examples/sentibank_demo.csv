@@ -1,0 +1,13 @@
+id,text,gold,gemini_flash,gemini_flash_ms,camel_bert,camel_bert_ms,arabert_v2,arabert_v2_ms
+1,التطبيق سريع جداً وخدمة العملاء ممتازة,positive,إيجابي,420,positive,65,positive,78
+2,خصموا من حسابي مرتين وما حدا برد علي,negative,سلبي,460,negative,71,negative,82
+3,كم ساعات دوام فرع رام الله يوم الخميس؟,neutral,محايد,390,neutral,62,positive,80
+4,يعطيكم العافية انحلت المشكلة بسرعة,positive,positive,410,positive,68,positive,75
+5,البطاقة توقفت بدون أي إشعار وانا بسافر,negative,negative,480,negative,74,negative,88
+6,ممكن رابط تفعيل خدمة التحويل الفوري؟,neutral,neutral,405,positive,66,neutral,79
+7,الصراف الآلي أكل البطاقة وما رجعت,negative,negative,495,negative,72,negative,85
+8,أحسن بنك وتعاملهم راقي جداً,positive,positive,430,positive,64,positive,76
+9,وين أقرب صراف آلي في أبو ديس؟,neutral,neutral,395,neutral,63,neutral,77
+10,التحديث الجديد سيء وبعلق كل شوي,negative,negative,470,neutral,70,negative,83
+11,خدمة واتساب سريعة ومريحة شكراً,positive,positive,415,positive,61,positive,74
+12,كيف أفتح حساب توفير جديد؟,neutral,neutral,400,neutral,67,neutral,79

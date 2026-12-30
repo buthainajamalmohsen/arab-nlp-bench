@@ -1,0 +1,30 @@
+name: "arab-nlp-bench"
+description: "Benchmark Arabic sentiment/classification models from CSV predictions and gate CI on Macro-F1."
+author: "Buthaina Mohsen"
+branding:
+  icon: "bar-chart-2"
+  color: "red"
+
+inputs:
+  csv-file:
+    description: "Path to evaluation CSV"
+    required: true
+  format:
+    description: "text, markdown, or json"
+    required: false
+    default: "markdown"
+  min-f1:
+    description: "Minimum Macro-F1 threshold (0.0-1.0)"
+    required: false
+    default: "0.0"
+
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+    - shell: bash
+      run: |
+        python3 -m pip install --quiet "${{ github.action_path }}"
+        arab-nlp-bench "${{ inputs.csv-file }}" --format "${{ inputs.format }}" --min-f1 "${{ inputs.min-f1 }}"

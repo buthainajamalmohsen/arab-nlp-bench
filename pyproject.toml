@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arab-nlp-bench"
+version = "0.1.0"
+description = "Zero-dependency evaluation & benchmarking CLI for Arabic sentiment and classification models."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Buthaina Mohsen" }]
+keywords = ["arabic-nlp", "sentiment-analysis", "benchmark", "evaluation", "arabert", "camel-bert", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+arab-nlp-bench = "arab_nlp_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
